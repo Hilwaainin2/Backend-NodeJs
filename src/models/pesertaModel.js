@@ -14,6 +14,7 @@ const getAllPeserta = async () => {
       p.hobi,
       p.foto,
       p.idkabko,
+      k.id_provinsi,
       k.nama AS nama_kabko,
       pr.nama AS nama_provinsi
     FROM peserta p
@@ -39,6 +40,7 @@ const getPesertaById = async (id) => {
       p.hobi,
       p.foto,
       p.idkabko,
+      k.id_provinsi,
       k.nama AS nama_kabko,
       pr.nama AS nama_provinsi
     FROM peserta p
